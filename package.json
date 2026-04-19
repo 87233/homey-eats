@@ -1,0 +1,29 @@
+{
+  "name": "homey-eats",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/homey-eats/",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/87233/homey-eats.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/87233/homey-eats/issues"
+  },
+  "homepage": "https://github.com/87233/homey-eats#readme",
+  "devDependencies": {
+    "glob": "^13.0.6",
+    "vite": "^8.0.8",
+    "vite-plugin-full-reload": "^1.2.0",
+    "vite-plugin-html-inject": "^1.1.2"
+  }
+}
