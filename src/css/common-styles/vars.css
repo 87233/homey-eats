@@ -1,0 +1,20 @@
+:root {
+  /* COLORS */
+  --clr-dark: #0b0500;
+  --clr-silver: #5e5c5b;
+  --clr-white: #ffffff;
+
+  /* GAPS */
+  --gap-xs: 4px;
+  --gap-sm: 8px;
+  --gap-md: 16px;
+  --gap-lg: 24px;
+  --gap-xl: 32px;
+  --gap-xxl: 64px;
+
+  /* Font */
+  --font-main: 'Montserrat', sans-serif;
+
+  /* Transition */
+  --transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}

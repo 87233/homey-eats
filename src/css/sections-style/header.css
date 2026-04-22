@@ -1,0 +1,61 @@
+.header {
+  background-color: var(--clr-dark);
+  color: var(--clr-white);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.placement-center {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo-conteiner {
+  display: flex;
+  gap: 32px;
+}
+
+/* .header-logo {
+} */
+
+.logo-text {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.logo-text-span {
+  display: block; /* Переносить текст на новий рядок */
+  margin-top: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+}
+
+.header-title {
+  display: block;
+}
+
+.header-nav {
+  display: flex;
+}
+
+.header-nav-list {
+  display: flex;
+  gap: 32px;
+  font-weight: 500;
+  font-size: 16px;
+  justify-content: flex-end;
+}
+.header-nav-item {
+}
+
+.header-nav-item:hover,
+.header-nav-item:focus {
+  color: var(--clr-silver);
+}
+.header-nav-link {
+}
+.header-burger-btn {
+}
+.header-burger-icon {
+}
